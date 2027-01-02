@@ -1,6 +1,5 @@
 streamlit
 tensorflow-cpu==2.18.0
-numpy==1.26.4
-pyarrow==17.0.0
+numpy==2.0.2
 pandas
 scikit-learn
